@@ -1,0 +1,94 @@
+
+<div class="component-container" appRevealOnScroll>
+  <div class="header-image" [style.backgroundImage]="'url(' + imagenHeader + ')'"appRevealOnScroll></div>
+  <h1 class="title">Natacion</h1>
+  <div class="titulo-subrayado"></div>
+
+  <div class="description">
+    <p>
+      Contamos con un natatorio propio de 25 mts. x 10 mts. en el edificio de Primaria y Secundaria.   La natación es un diferenciador a lo largo del trayecto escolar de nuestros alumnos.
+    </p>
+    <h3>Salas de 2 y 3 años</h3>
+    <p>Promovemos la ambientación con el medio acuático y el fortalecimiento de los vínculos familiares a través de una propuesta esencialmente recreativa. </p>
+    <ul>
+      <p>Nuestra propuesta:</p>
+      <li>1 clase semanal OPCIONAL, junto con los papás fuera del horario de clases.  </li>
+    </ul>
+    <h3>Salas de 4 y 5 años</h3>
+    <p>Apuntamos a que ganen confianza a través del juego y progresivamente comiencen a soltarse hasta lograr distintos tipos de flotación finalizada la sala de 5 años. </p>
+    <ul>
+      <p>Nuestra propuesta:</p>
+      <li>1 clase semanal en el turno tarde, dentro de la jornada escolar.</li>
+    </ul>
+     <h3>1º, 2º y 3º año de Primaria</h3>
+    <p>Damos continuidad a lo propuesto en el Nivel Inicial, desde una modalidad de enseñanza global y lúdica, con el objetivo de afianzar logros y comenzar los desplazamientos en distintas posiciones mediante el uso de piernas y brazos. 
+ </p>
+    <ul>
+      <p>Nuestra propuesta:</p>
+      <li>1 clase semanal en el turno tarde, dentro de la jornada escolar  </li>
+    </ul>
+     <h3>A partir de 4° año de Primaria</h3>
+    <p>Coordinamos los movimientos con la respiración para empezar a delinear los distintos estilos. Finalizada la primaria, nuestros niños tienen una idea básica de crol y espalda y algunos participan de encuentros intercolegiales formativos. </p>
+    <ul>
+      <p>Nuestra propuesta:</p>
+      <li>1 clase semanal en el turno tarde, dentro de la jornada escolar.</li>
+    </ul>
+     <h3>Salas de 2 y 3 años</h3>
+    <p>Promovemos la ambientación con el medio acuático y el fortalecimiento de los vínculos familiares a través de una propuesta esencialmente recreativa. </p>
+    <ul>
+      <p>Nuestra propuesta:</p>
+      <li>1 clase semanal OPCIONAL, junto con los papás fuera del horario de clases.  </li>
+    </ul>
+    <div class="carousel-container">
+  <div class="carousel" [style.transform]="'translateX(-' + currentIndex * 100 + '%)'">
+    <img *ngFor="let image of images" [src]="image" alt="Imagen de carrusel" />
+  </div>
+  <button class="carousel-button prev" (click)="prevSlide()">‹</button>
+  <button class="carousel-button next" (click)="nextSlide()">›</button>
+</div>
+
+  </div>
+
+
+<section class="page-section" appRevealOnScroll>
+  <article
+    class="escuela"
+    *ngFor="let escuela of escuelas; let i = index"
+    [class.reverse]="i % 2 === 1"
+    [class.alt-background]="i % 2 === 1"
+  >
+    <div class="text-container">
+      <div class="tituloContainer">
+        <h2 class="title">{{ escuela.titulo }}</h2>
+        <div class="titulo-subrayado"></div>
+      </div>
+      <p class="text" *ngIf="escuela.descripcion">
+        {{ escuela.descripcion }}
+      </p>
+        <h3 *ngIf="escuela.tituloLista">{{ escuela.tituloLista }}</h3>
+      <p class="text" *ngIf="escuela.descripcion">
+        {{ escuela.descripcion2 }}
+      </p>
+      <ul class="feature-list" *ngIf="escuela.lista?.length">
+        <li *ngFor="let item of escuela.lista">{{ item }}</li>
+      </ul>
+      <p class="text" *ngIf="escuela.descripcion">
+        {{ escuela.descripcion3 }}
+      </p>
+      <ul class="feature-list" *ngIf="escuela.lista?.length">
+        <li *ngFor="let item of escuela.lista2">{{ item }}</li>
+      </ul>
+          <p class="text" *ngIf="escuela.descripcion">
+        {{ escuela.descripcion4 }}
+      </p>
+      <ul class="feature-list" *ngIf="escuela.lista?.length">
+        <li *ngFor="let item of escuela.lista3">{{ item }}</li>
+      </ul>
+    </div>
+    <div class="image-container">
+      <img [src]="escuela.imagen" [alt]="escuela.alt" class="image" />
+    </div>
+  </article>
+</section>
+
+

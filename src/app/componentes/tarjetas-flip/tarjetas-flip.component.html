@@ -1,0 +1,14 @@
+<div class="card">  
+    <div class="face front"> 
+      <img [src]="tarjeta.imagen" [alt]="tarjeta.titulo">
+      <h3>{{ tarjeta.titulo }}</h3>
+    </div>
+    <div class="face back">
+      <h3>{{ tarjeta.titulo }}</h3>
+      <p>{{ tarjeta.descripcion }}</p>
+      <div class="link_categorias">
+        <a [routerLink]="['/', tarjeta.link]">Ver más...</a>
+      </div>
+    </div>
+  </div>
+  

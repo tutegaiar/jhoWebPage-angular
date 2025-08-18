@@ -1,0 +1,89 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top custom-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" id="logo" [routerLink]="['/']" (click)="cerrarNavbar()">
+      <img src="assets/jho_img.png" alt="Logo" class="logo-img" />
+    </a>
+    <div class="jubileo-logo">
+      <img src="assets/jubileo.png" alt="" />
+    </div>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <!-- Nosotros -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Nosotros
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" [routerLink]="['/administracion']" (click)="cerrarNavbar()">Admin</a></li>
+            <li><a class="dropdown-item" [routerLink]="['/autoridades']" (click)="cerrarNavbar()">Autoridades</a></li>
+            <li><a class="dropdown-item"  [routerLink]="['/historia']" (click)="cerrarNavbar()">Historia</a></li>
+            <li><a class="dropdown-item" href="#" (click)="cerrarNavbar()">Misión</a></li>
+            <li><a class="dropdown-item" href="#" (click)="cerrarNavbar()">Futuro</a></li>
+          </ul>
+        </li>
+
+        <!-- Educación -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Educación
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" [routerLink]="['/maternal-inicial']" (click)="cerrarNavbar()">Maternal e Inicial</a></li>
+            <li><a class="dropdown-item" [routerLink]="['/primaria']" (click)="cerrarNavbar()">Primaria</a></li>
+            <li><a class="dropdown-item" [routerLink]="['/secundaria']" (click)="cerrarNavbar()">Secundaria</a></li>
+            <li><a class="dropdown-item" [routerLink]="['/deportes']" (click)="cerrarNavbar()">Deportes</a></li>
+            <li><a class="dropdown-item" [routerLink]="['/idiomas']" (click)="cerrarNavbar()">Idioma</a></li>
+          </ul>
+        </li>
+
+        <!-- Pastoral -->
+        <li class="nav-item">
+          <a class="nav-link" href="#" (click)="cerrarNavbar()">Pastoral</a>
+        </li>
+
+        <!-- Novedades -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Novedades
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#" [routerLink]="['/uniformes']">Uniforme</a></li>
+            <li><a class="dropdown-item" href="#" (click)="cerrarNavbar()">Protecciones</a></li>
+            <li><a class="dropdown-item" href="#" (click)="cerrarNavbar()">Contenido Educativo</a></li>
+            <li><a class="dropdown-item" href="#" (click)="cerrarNavbar()">Grooming</a></li>
+          </ul>
+        </li>
+
+        <!-- Comunidades -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Comunidades
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#" (click)="cerrarNavbar()">Ex Alumnos</a></li>
+            <li><a class="dropdown-item" href="#" (click)="cerrarNavbar()">UPF</a></li>
+          </ul>
+        </li>
+
+        <!-- Inscripciones -->
+        <li class="nav-item">
+          <a class="nav-link btn-inscripciones" [routerLink]="['/inscripciones']" (click)="cerrarNavbar()">Inscripciones</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

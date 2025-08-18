@@ -1,0 +1,126 @@
+/* Estilos generales del footer (ya existentes) */
+.custom-footer {
+  background-color: #343a40;
+  color: #fff;
+  padding: 2rem 0;
+
+  h5 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+  }
+
+  p, li {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  .footer-info,
+  .footer-social,
+  .footer-community {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .footer-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem
+  }
+
+  .footer-social {
+  align-content: space-evenly;
+
+  }
+  .list-unstyled{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .footer-social img{
+width: 30px;    
+  }
+
+  .footer-bottom {
+    border-top: 1px solid #495057;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    font-size: 1rem;
+    text-align: center;
+  }
+  .footer-community{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 2rem
+  }
+  .cvDiv{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    text-align: center;
+    gap: 0.5rem
+  }
+    .inrtanetDiv{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 0.5rem
+  } 
+  .inrtanetDiv button{
+    margin-top: 40px
+  }
+  img {
+    width: 200px;
+  }
+}
+
+/* --- BOTONES CHETOS --- */
+.custom-footer button {
+  background-color: #a6180d;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  margin-top: 0.6rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.custom-footer button:hover {
+  background-color: #cc1e11;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+/* Botón de Intranet diferenciado */
+.custom-footer .inrtanetDiv button {
+  background-color: #0069d9;
+}
+
+.custom-footer .inrtanetDiv button:hover {
+  background-color: #0053a6;
+}
+

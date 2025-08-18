@@ -1,0 +1,113 @@
+.custom-navbar {
+  background-color: white !important;
+  border-bottom: 2px solid grey;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 0 2rem;
+}
+.jubileo-logo {
+  display: flex;
+  width: 5%;
+  min-width: 50px;
+  img{
+    width: 100%;
+  };
+}
+
+.navbar-nav {
+  margin-left: auto;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  font-weight: 700;
+  color: #212529;
+  transition: color 0.3s ease;
+  padding: 0.5rem 1rem;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #007bff;
+}
+
+.btn-inscripciones {
+  background-color: #a6180d;
+  color: #fff !important;
+  border-radius: 0.375rem;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.btn-inscripciones:hover {
+  background-color: #c92a1d;
+  color: #fff !important;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.dropdown-toggle {
+  background-color: white !important;
+  font-weight: 700;
+  color: #212529;
+  transition: color 0.3s ease;
+  padding: 0.5rem 1rem;
+  border: none;
+}
+
+.dropdown-toggle:hover {
+  color: #007bff;
+}
+
+/* Mostrar dropdown al pasar el mouse */
+.navbar .dropdown:hover > .dropdown-menu {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Animaciones para dropdown */
+/* Animación base */
+.dropdown-menu {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  display: block !important;
+  visibility: hidden;
+  position: absolute;
+}
+
+.dropdown.open .dropdown-menu {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+
+.dropdown-item {
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  color: #212529;
+  white-space: nowrap;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+}
+/* Solo aplica el margen inferior en pantallas pequeñas (mobile) */
+@media (max-width: 991.98px) {
+  .btn-inscripciones {
+    margin-bottom: 1.5rem; /* igual a mb-4 */
+  }
+
+}
+@media (max-width: 440px) {
+  #logo{
+    width: 150px;
+    img{
+      width: 100%;
+    }
+  }
+}

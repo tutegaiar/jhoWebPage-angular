@@ -1,0 +1,96 @@
+<div id="heroCarousel"
+     class="carousel slide carousel-fade"
+     data-bs-ride="carousel"
+     data-bs-interval="4000"
+     data-bs-pause="false"
+     data-bs-wrap="true"  appRevealOnScroll>
+
+  <!-- Indicadores -->
+<div class="carousel-indicators">
+  <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+  <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+  <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+</div>
+
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div class="skewed">
+        <div class="text">
+          <h2>Instituto Jesús en el Huerto de los Olivos</h2>
+          <p id="lema">Guiados por la fe, educando para el futuro</p>
+            <button class="btn btn-primary"(click)="irAInscripciones()">inscripciones</button>
+        </div>
+        <div class="image">
+          <div>
+            <img src="assets/esquina.jpg" alt="esquina" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="skewed">
+        <div class="text">
+          <h2>Maternal e Inicial</h2>
+          <p>Nuestro objetivo es brindar oportunidades para el inicio del  desarrollo de  las capacidades individuales en cada uno de nuestros alumnos a partir de sus propias fortalezas y de la construcción del vínculo.</p>
+            <button class="btn btn-primary" (click)="irAInicial()">Ver más</button>
+        </div>
+        <div class="image">
+          <div>
+            <img src="assets/ninos-jugando-1.jpg" alt="esquina" />
+          </div>
+        </div>
+      </div>
+    </div>
+        <div class="carousel-item">
+      <div class="skewed">
+        <div class="text">
+          <h2>Primaria</h2>
+          <p>En esta etapa continuamos brindando una formación integral en la que los alumnos desarrollan habilidades específicas de la edad para avanzar en aprendizajes académicos, vivenciar los valores cristianos y crecer en habilidades sociales inherentes a una escuela inclusiva.</p>
+    <button class="btn btn-primary" (click)="irAPrimaria()">Ver más</button>
+        </div>
+        <div class="image">
+          <div>
+            <img src="assets/chicos_primaria.png" alt="esquina" />
+          </div>
+        </div>
+      </div>
+    </div>
+        <div class="carousel-item">
+      <div class="skewed">
+        <div class="text">
+          <h2>Secundaria</h2>
+          <p>Para alcanzar nuestro perfil de egresado desarrollamos en ellos competencias y habilidades socioemocionales que les permitan.</p>
+          <button class="btn btn-primary" (click)="irASecundaria()">Ver más</button>
+        </div>
+        <div class="image">
+          <div>
+            <img src="assets/chicos_secundaria.jpg" alt="esquina" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div appRevealOnScroll>
+  <h3 class="titulo">Conoce nuestra institucion</h3>
+  <div class="titulo-subrayado" appRevealOnScroll></div>
+  <div class="videoContainer" appRevealOnScroll>
+    <video controls poster="assets/preview-video.jpg" width="100%">
+      <source src="assets/video-institucion.mp4" type="video/mp4" />
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+
+</div>
+
+<!-- Tarjetas -->
+<div class="tarjetasContainer" appRevealOnScroll>
+  <app-tarjetas-flip 
+    *ngFor="let t of tarjetas"
+    [tarjeta]="t">
+  </app-tarjetas-flip>
+</div>

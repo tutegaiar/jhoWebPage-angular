@@ -1,0 +1,17 @@
+<div appRevealOnScroll>
+  <h1 class="titulo">Autoridades</h1>
+  <div class="titulo-subrayado"></div>
+  <div class="grid">
+    @for (autoridad of autoridades; track autoridad) {
+      <div class="card">
+        <div class="card-image">
+          <img [src]="autoridad.foto" [alt]="autoridad.nombre" />
+        </div>
+        <div class="card-content">
+          <h3 class="authority-name" appSlideInFromSide>{{ autoridad.nombre }}</h3>
+          <p class="authority-role">{{ autoridad.rol }}</p>
+        </div>
+      </div>
+    }
+  </div>
+</div>

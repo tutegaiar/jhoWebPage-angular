@@ -1,0 +1,60 @@
+<section class="inicial-section" appRevealOnScroll>
+  <h1 class="main-title">Maternal e inicial</h1 >
+  <div class="titulo-subrayado"></div>
+
+  <div class="video-container">
+    <video controls poster="assets/preview-video.jpg">
+      <source src="assets/video-primaria.mp4" type="video/mp4" />
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+  <div class="inicial-cards">
+    @for (card of cards; track card; let i = $index) {
+      <article class="inicial-card" [class.reverse]="i % 2 === 1"  appRevealOnScroll>
+        <div class="card-image">
+          <img [src]="card.imagen" [alt]="card.alt" loading="lazy" />
+    
+        </div>
+        <div class="card-content">
+          <h2>
+            <span class="icon" [innerHTML]="card.icon"></span>
+            {{ card.titulo }}
+          </h2>
+          @if (card.descripcion) {
+            <p class="desc">{{ card.descripcion }}</p>
+          }
+          @if (card.lista?.length) {
+            <ul class="feature-list">
+              @for (item of card.lista; track item) {
+                <li>
+                  <span class="feature-icon">&#10003;</span>
+                  {{ item }}
+                </li>
+              }
+            </ul>
+          }
+        </div>
+      </article>
+    }
+  </div>
+  <section class="galeria-section" appRevealOnScroll>
+    <h2 class="galeria-title">Galeria de Fotos</h2>
+    <div class="titulo-subrayado"></div>
+    <div class="galeria-grid">
+      @for (img of galeria; track img) {
+        <div class="galeria-item" (click)="abrirLightbox(img)">
+          <img [src]="img.src" [alt]="img.alt" loading="lazy" />
+        </div>
+      }
+    </div>
+  
+  </section>
+</section>
+@if (lightboxAbierto) {
+  <div class="lightbox" (click)="cerrarLightbox()">
+    <button class="navegar-btn izquierda" (click)="navegarImagen('anterior'); $event.stopPropagation()">&#9664;</button>
+    <img [src]="imagenActual?.src" [alt]="imagenActual?.alt" />
+    <button class="navegar-btn derecha" (click)="navegarImagen('siguiente'); $event.stopPropagation()">&#9654;</button>
+    <button class="cerrar-btn" (click)="cerrarLightbox(); $event.stopPropagation()">×</button>
+  </div>
+}

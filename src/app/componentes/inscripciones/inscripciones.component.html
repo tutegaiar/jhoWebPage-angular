@@ -1,0 +1,11 @@
+<div class="inscripcion-container" appRevealOnScroll>
+  <div class="formulario">
+    <h2>Inscripción</h2>
+    <div class="titulo-subrayado"></div>
+    <iframe [src]="googleFormUrl | safe" width="100%" frameborder="0" marginheight="0" marginwidth="0"></iframe>
+  </div>
+  <div class="imagenes">
+    <img *ngFor="let imagen of imagenes" [src]="imagen" alt="Imagen relacionada con la inscripción" />
+  </div>
+</div>
+
