@@ -10,14 +10,14 @@ import { CommonModule } from '@angular/common';
 export class MaternalInicialComponent {
   cards = [
     {
-      imagen: 'assets/primariaPage1.png',
+      imagen: 'assets/inicialPage1.jpg',
       alt: 'secundaria',
       titulo: 'Maternal e Inicial ',
       descripcion:
         'Acompañamos el desarrollo integral de cada alumno, potenciando sus capacidades y fortaleciendo vínculos de confianza. Fomentamos que descubran sus dones y talentos para ponerlos al servicio de los demás, promoviendo el trabajo colaborativo, la empatía y el respeto dentro de la sala',
     },
     {
-      imagen: 'assets/primariaPage2.jpg',
+      imagen: 'assets/inicialPage2.jpg',
       alt: 'Propuesta',
       titulo: 'Nuestra Propuesta',
       lista: [
@@ -30,14 +30,14 @@ export class MaternalInicialComponent {
       icon: `<svg width="24" height="24" fill="#43a047" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>`,
     },
     {
-      imagen: 'assets/primariaPage3.jpg',
+      imagen: 'assets/inicialPage3.jpg',
       alt: 'Inclusión',
       titulo: 'Equipo de orientacion escolar',
       descripcion:
         'En nuestra escuela creemos en el valor de la diversidad, por lo que la inclusión de todos los alumnos es un objetivo presente en la vida cotidiana. El Equipo de Orientación Escolar orienta, acompaña y asesora a los docentes en la propuesta, consenso e implementación de actividades diseñadas para que cada grupo de niños pueda aprender y desarrollarse, garantizando que el aprendizaje sea posible para todos.',
     },
     {
-      imagen: 'assets/primariaPage4.png',
+      imagen: 'assets/familia.png',
       alt: 'Familia y Escuela',
       titulo: 'Familia y Escuela',
       descripcion:

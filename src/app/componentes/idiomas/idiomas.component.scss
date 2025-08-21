@@ -363,15 +363,37 @@
 
 .video-container {
   display: flex;
-  width: 100%;
   justify-content: center;
   margin-bottom: 2.5rem;
 
-  video {
-    width: 100%;
-    max-width: 1200px;
-    border-radius: 16px;
-    box-shadow: 0 4px 24px rgba(5,36,80,0.10);
-    background: #000;
+ iframe {
+    width: 80%;
+    max-width: 900px;
+    height: 450px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.15);
+    transition: box-shadow 0.2s;
+
+    &:hover {
+      box-shadow: 0 8px 48px rgba(0, 0, 0, 0.25);
+    }
+ }
+
+  .video-link {
+    margin-top: 1rem;
+    text-align: center;
+
+    a {
+      color: #1976d2;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.2s;
+
+      &:hover {
+        color: #1565c0;
+      }
+    }
   }
 }
